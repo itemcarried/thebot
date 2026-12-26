@@ -66,6 +66,7 @@ MAP_ROLES = {
     "rp_downpour": 1540466585574310008,
     "rp_yantar": 1540466663395299368,
     "rp_naboo_city_v2_3_night": 1540466715132166214
+    "gm_erased": 1586379032855838721
 }
 
 CHECK_INTERVAL = 60
